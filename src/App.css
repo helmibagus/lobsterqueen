@@ -1,0 +1,245 @@
+.lq-team-twitter {
+  display: inline-block;
+  margin-top: 0.3em;
+  margin-left: 0.2em;
+  transition: transform 0.2s;
+}
+.lq-team-twitter:hover {
+  transform: scale(1.15) rotate(-6deg);
+}
+.lq-contract-address {
+  margin-top: 0.7rem;
+  font-size: 1.05rem;
+  color: #2d1e00;
+  background: #fff8e1cc;
+  border-radius: 10px;
+  display: inline-block;
+  padding: 0.3em 1em;
+  font-weight: 500;
+  box-shadow: 0 1px 6px #ffb34733;
+}
+/* Social icons */
+.lq-socials {
+  margin-top: 1.5rem;
+  display: flex;
+  justify-content: center;
+  gap: 1.2rem;
+}
+.lq-social-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  box-shadow: 0 2px 8px #ffb34755;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.lq-social-icon:hover, .lq-social-icon:focus {
+  transform: scale(1.12) rotate(-6deg);
+  box-shadow: 0 4px 16px #ff6f6166;
+}
+
+.lobsterqueen-container {
+  font-family: 'Comic Sans MS', 'Comic Sans', cursive, system-ui, sans-serif;
+  background: linear-gradient(135deg, #ffb347 0%, #ffcc80 100%);
+  min-height: 100vh;
+  color: #2d1e00;
+  padding-bottom: 40px;
+}
+
+.lq-header {
+  text-align: center;
+  padding: 2rem 1rem 1rem 1rem;
+  background: linear-gradient(90deg, #ff6f61 0%, #ffb347 100%);
+  border-bottom: 4px dashed #ff6f61;
+}
+.lq-logo {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  border: 4px solid #fff;
+  box-shadow: 0 4px 24px #ffb34799;
+  margin-bottom: 1rem;
+  background: #fff8e1;
+}
+.lq-tagline {
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin: 0.5rem 0 1.5rem 0;
+  color: #fff8e1;
+  text-shadow: 1px 2px 8px #ff6f61;
+}
+.lq-cta {
+  display: inline-block;
+  background: #ff6f61;
+  color: #fff8e1;
+  padding: 0.8em 2em;
+  border-radius: 30px;
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin-top: 1rem;
+  text-decoration: none;
+  box-shadow: 0 2px 12px #ffb34788;
+  transition: background 0.2s, transform 0.2s;
+}
+.lq-cta:hover, .lq-cta:focus {
+  background: #ffb347;
+  color: #ff6f61;
+  transform: scale(1.05) rotate(-2deg);
+}
+
+.lq-section {
+  background: #fff8e1cc;
+  margin: 2rem auto;
+  max-width: 700px;
+  border-radius: 24px;
+  box-shadow: 0 2px 16px #ffb34733;
+  padding: 2rem 1.5rem;
+  text-align: center;
+}
+.lq-section h2 {
+  color: #ff6f61;
+  margin-bottom: 1rem;
+  font-size: 2rem;
+}
+.lq-tokenomics ul {
+  list-style: none;
+  padding: 0;
+  font-size: 1.1rem;
+}
+.lq-tokenomics li {
+  margin: 0.5em 0;
+}
+.lq-roadmap ol {
+  text-align: left;
+  margin: 0 auto;
+  max-width: 350px;
+  font-size: 1.1rem;
+}
+.lq-team-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+  margin-top: 1.5rem;
+}
+.lq-team-member {
+  background: #fff3e0;
+  border-radius: 16px;
+  box-shadow: 0 1px 8px #ffb34744;
+  padding: 1rem;
+  width: 140px;
+  text-align: center;
+}
+.lq-team-member img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  border: 2px solid #ffb347;
+  margin-bottom: 0.5rem;
+  background: #fff8e1;
+}
+.lq-buy ol {
+  text-align: left;
+  margin: 0 auto 1.5rem auto;
+  max-width: 350px;
+  font-size: 1.1rem;
+}
+.lq-cta-buy {
+  background: #2d1e00;
+  color: #ffb347;
+  border: 2px solid #ffb347;
+  margin-top: 0.5rem;
+}
+.lq-cta-buy:hover, .lq-cta-buy:focus {
+  background: #ffb347;
+  color: #2d1e00;
+}
+.lq-footer {
+  text-align: center;
+  padding: 2rem 1rem 1rem 1rem;
+  color: #ff6f61;
+  font-size: 1.1rem;
+  margin-top: 2rem;
+}
+
+
+@media (max-width: 900px) {
+  .lq-section {
+    max-width: 98vw;
+    padding: 1.2rem 0.5rem;
+  }
+  .lq-header {
+    padding: 1.2rem 0.5rem 0.7rem 0.5rem;
+  }
+  .lq-logo {
+    width: 80px;
+    height: 80px;
+  }
+  .lq-team-list {
+    gap: 1.2rem;
+  }
+  .lq-team-member {
+    width: 110px;
+    padding: 0.7rem;
+  }
+  .lq-team-member img {
+    width: 60px;
+    height: 60px;
+  }
+  .lq-tagline {
+    font-size: 1.1rem;
+  }
+  .lq-cta, .lq-cta-buy {
+    font-size: 1rem;
+    padding: 0.6em 1.2em;
+  }
+}
+
+@media (max-width: 600px) {
+  .lobsterqueen-container {
+    padding-bottom: 20px;
+  }
+  .lq-header {
+    padding: 0.7rem 0.2rem 0.5rem 0.2rem;
+  }
+  .lq-logo {
+    width: 56px;
+    height: 56px;
+    margin-bottom: 0.5rem;
+  }
+  .lq-tagline {
+    font-size: 0.95rem;
+    margin-bottom: 0.7rem;
+  }
+  .lq-section {
+    padding: 0.7rem 0.2rem;
+    margin: 1rem 0;
+    border-radius: 14px;
+  }
+  .lq-section h2 {
+    font-size: 1.2rem;
+  }
+  .lq-team-list {
+    flex-direction: column;
+    gap: 0.7rem;
+  }
+  .lq-team-member {
+    width: 90px;
+    padding: 0.4rem;
+    font-size: 0.9rem;
+  }
+  .lq-team-member img {
+    width: 40px;
+    height: 40px;
+  }
+  .lq-socials {
+    gap: 0.7rem;
+  }
+  .lq-social-icon {
+    width: 28px;
+    height: 28px;
+  }
+  .lq-footer {
+    font-size: 0.9rem;
+    padding: 1rem 0.2rem 0.7rem 0.2rem;
+  }
+}
